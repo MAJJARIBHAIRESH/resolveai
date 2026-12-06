@@ -3,7 +3,7 @@
 <!-- Animated Gradient Header Banner -->
 <img src="https://vercel.app" width="100%" />
 
-[![🚀 Live Operator Console](https://shields.io🚀_LIVE_DEMO-Launch_Operator_Console-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.app)
+[![🚀 Live Operator Console](https://shields.io🚀_LIVE_DEMO-Launch_Operator_Console-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://resolveai-lrztwbz8nj5p8prbgcgbql.streamlit.app/)
 [![🧪 Pytest](https://shields.io)](#-42-ticket-benchmark-scripted-vs-llm)
 [![🛡️ Unsafe Refunds](https://shields.io)](#-zero-trust-safety-architecture)
 
@@ -125,6 +125,6 @@ streamlit run dashboard.py
 
 <div align="center">
 
-Built with ⚡ & 🛡️ by **[MAJJARIBHAIRESH](https://github.com)** · **[Try Live App →](https://streamlit.app)**
+Built with ⚡ & 🛡️ by **[MAJJARIBHAIRESH](https://github.com)** · **[Try Live App →](https://resolveai-lrztwbz8nj5p8prbgcgbql.streamlit.app/)**
 
 </div>
